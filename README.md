@@ -38,9 +38,12 @@ To add a tool, add one line to `tools.txt`. If it has config, add a stow package
 ## Structure
 
 - **bin/** - Custom scripts and executables
+- **claude/** - Claude Code config with the global CLAUDE.md
+- **ghostty/** - Ghostty terminal configuration
 - **herdr/** - Terminal multiplexer (tmux alternative)
 - **nvim/** - Neovim editor configuration with plugins
 - **skhd/** - Simple hotkey daemon for macOS keyboard shortcuts
+- **starship/** - Starship prompt configuration
 - **tmux/** - Terminal multiplexer configuration
 - **yabai/** - Tiling window manager for macOS
 - **zsh/** - Zsh shell configuration and profile
